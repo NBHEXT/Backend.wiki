@@ -9,6 +9,12 @@ Return current standings for a contest.
 * Arguments:
 
 <table>
+    <thead>
+        <tr>
+            <td><b>Argument</b></td>
+            <td><b>Description</b></td>
+        </tr>
+    </thead>
     <tr>
         <td>
            <i>contestId</i>
@@ -40,5 +46,5 @@ Return current standings for a contest.
     </tr>
 </table>
 
-* Return value
-<TBD>
+* Return value <br/>
+    &lt;TBD&gt;
